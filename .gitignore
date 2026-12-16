@@ -1,1 +1,11 @@
-toolchain/
+# build OUT build
+/out/
+
+# Logs, and others trash
+*.log
+*~
+*.orig
+*.rej
+*.swp
+.vscode/
+.idea/
