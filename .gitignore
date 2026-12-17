@@ -10,3 +10,7 @@
 .vscode/
 .idea/
 /toolchain/
+last_kmsg.txt
+pmsg-ramoops-0
+samsung_reset.txt
+__pycache__/
